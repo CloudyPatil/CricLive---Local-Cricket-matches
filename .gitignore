@@ -1,0 +1,8 @@
+/build/
+.dart_tool/
+.idea/
+*.iml
+android/app/google-services.json
+android/key.properties
+**/keystore.jks
+firebase_options.dart
